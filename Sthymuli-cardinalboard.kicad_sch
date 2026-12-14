@@ -5336,16 +5336,6 @@
 	)
 	(wire
 		(pts
-			(xy 237.49 100.33) (xy 233.68 100.33)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "889d5f3f-ac77-4991-9f6d-7f5380f195df")
-	)
-	(wire
-		(pts
 			(xy 139.7 105.41) (xy 139.7 107.95)
 		)
 		(stroke
@@ -5756,16 +5746,6 @@
 	)
 	(wire
 		(pts
-			(xy 187.96 99.06) (xy 190.5 99.06)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b1097afa-c360-4d55-950f-29b5af6e4758")
-	)
-	(wire
-		(pts
 			(xy 133.35 148.59) (xy 134.62 148.59)
 		)
 		(stroke
@@ -6003,16 +5983,6 @@
 			(type default)
 		)
 		(uuid "c612deee-4e18-4f2a-932f-34e693132077")
-	)
-	(wire
-		(pts
-			(xy 237.49 97.79) (xy 233.68 97.79)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c69dd6fe-2df8-440c-9ace-ab85e1a182cb")
 	)
 	(wire
 		(pts
@@ -6754,9 +6724,9 @@
 			)
 		)
 	)
-	(global_label "SCL"
+	(global_label "SENS_SCL"
 		(shape input)
-		(at 233.68 97.79 180)
+		(at 237.49 97.79 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -6766,7 +6736,7 @@
 		)
 		(uuid "362c42b3-f712-441f-b6d1-827e3334f002")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 227.1872 97.79 0)
+			(at 230.997 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6826,7 +6796,7 @@
 			)
 		)
 	)
-	(global_label "SDA"
+	(global_label "SENS_SDA"
 		(shape bidirectional)
 		(at 187.96 93.98 180)
 		(fields_autoplaced yes)
@@ -6946,9 +6916,9 @@
 			)
 		)
 	)
-	(global_label "SDA"
+	(global_label "SENS_SDA"
 		(shape bidirectional)
-		(at 233.68 100.33 180)
+		(at 237.49 100.33 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -6958,7 +6928,7 @@
 		)
 		(uuid "689d7b1c-3720-43b1-84c4-03ff7677e5fd")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 226.0154 100.33 0)
+			(at 229.825 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6994,7 +6964,7 @@
 			)
 		)
 	)
-	(global_label "SCL"
+	(global_label "SENS_SCL"
 		(shape input)
 		(at 262.89 48.26 0)
 		(fields_autoplaced yes)
@@ -7042,31 +7012,7 @@
 			)
 		)
 	)
-	(global_label "ACC_INT"
-		(shape input)
-		(at 187.96 99.06 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "78ba0e37-2b58-4737-b3a3-e84ef2fba504")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 177.4757 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-	)
-	(global_label "SCL"
+	(global_label "SENS_SCL"
 		(shape output)
 		(at 187.96 96.52 180)
 		(fields_autoplaced yes)
@@ -7210,7 +7156,7 @@
 			)
 		)
 	)
-	(global_label "SDA"
+	(global_label "SENS_SDA"
 		(shape bidirectional)
 		(at 262.89 50.8 0)
 		(fields_autoplaced yes)
@@ -8017,7 +7963,7 @@
 				)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "GND_SENS"
 			(at 219.456 73.66 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8528,7 +8474,7 @@
 				)
 			)
 		)
-		(property "Value" "+3V3"
+		(property "Value" "+3V3_SENS"
 			(at 184.658 85.344 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8859,7 +8805,7 @@
 				)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "GND_SENS"
 			(at 275.336 59.69 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10098,7 +10044,7 @@
 				)
 			)
 		)
-		(property "Value" "+3V3"
+		(property "Value" "+3V3_SENS"
 			(at 202.438 30.734 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12213,7 +12159,7 @@
 				)
 			)
 		)
-		(property "Value" "+3V3"
+		(property "Value" "+3V3_SENS"
 			(at 263.398 84.074 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12962,8 +12908,8 @@
 				)
 			)
 		)
-		(property "Value" "GND"
-			(at 185.674 104.14 0)
+		(property "Value" "GND_SENS"
+			(at 187.96 109.22 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14846,7 +14792,7 @@
 				)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "GND_SENS"
 			(at 237.24 92.71 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15099,7 +15045,7 @@
 				)
 			)
 		)
-		(property "Value" "GND"
+		(property "Value" "GND_SENS"
 			(at 249.936 113.03 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16453,7 +16399,7 @@
 				)
 			)
 		)
-		(property "Value" "+3V3"
+		(property "Value" "+3V3_SENS"
 			(at 278.638 34.544 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18329,6 +18275,196 @@
 				)
 			)
 		)
+	)
+	(no_connect
+		(at 190.5 99.06)
+		(uuid "b4c2361e-9aca-4a09-a8ae-e4919c0b8acf")
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 185.42 91.44 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a0dd68b5-f29f-48e5-a807-efb2b8bc5f90")
+		(property "Reference" "#FLG07"
+			(at 185.42 89.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 179.07 88.9 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 185.42 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 185.42 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 185.42 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4d79a356-be35-4b20-8f45-f79079aef3c4")
+		)
+		(instances
+			(project "Sthymuli-cardinalboard"
+				(path "/a56c3281-40b7-4048-95ca-500415dc80a4"
+					(reference "#FLG07")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 185.42 91.44) (xy 187.96 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2d43dee1-8dfe-4eb6-b5b7-18de2cb23fd8")
+	)
+	(junction
+		(at 187.96 91.44)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "59e0be7f-9483-469f-8cc1-7d029db00142")
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 185.42 104.14 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "247d45b5-1fec-4daf-baa7-0258931aeec9")
+		(property "Reference" "#FLG08"
+			(at 185.42 102.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 179.07 105.41 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 185.42 104.14 180)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 185.42 104.14 180)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 185.42 104.14 180)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "010eefb3-6a12-4473-bb53-12137c7ef412")
+		)
+		(instances
+			(project "Sthymuli-cardinalboard"
+				(path "/a56c3281-40b7-4048-95ca-500415dc80a4"
+					(reference "#FLG08")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 185.42 104.14) (xy 187.96 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ebccec40-0b88-492d-9abe-177cc6ea3f79")
+	)
+	(junction
+		(at 187.96 104.14)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "050a6485-7347-4983-9296-e51a00527d47")
 	)
 	(sheet_instances
 		(path "/"
