@@ -1,6 +1,7 @@
 name: Export KiCad outputs
 
-# Schematic PDF, layout PDF, 3D STEP and 3D renders -> exports/
+# Schematic PDF, layout PDF, 3D STEP, 3D renders and JLCPCB fabrication
+# files (Gerber zip, BOM CSV, placement CSV) -> exports/
 # On main the results are committed back; on PRs they are attached as an artifact.
 
 on:
@@ -38,7 +39,7 @@ jobs:
           kicad-cli version
           python3 -c "import pcbnew; print('pcbnew', pcbnew.Version())"
 
-      - name: Export PDFs, STEP and 3D renders
+      - name: Export PDFs, STEP, 3D renders and JLC fabrication files
         # xvfb gives the 3D renderer a display on the headless runner
         run: xvfb-run -a scripts/export.sh
 
@@ -58,6 +59,6 @@ jobs:
             echo "No changes in exports/."
             exit 0
           fi
-          git commit -m "Auto-export KiCad PDFs, STEP and 3D renders"
+          git commit -m "Auto-export KiCad PDFs, STEP, 3D renders and JLC fab files"
           git pull --rebase
           git push

@@ -17,5 +17,9 @@ Regenerated automatically by the [export workflow](.github/workflows/export.yml)
   * [main board](exports/Sthymuli-cardinalboard.step)
   * [sensor board](exports/Sthymuli-cardinalboard_sensor.step) (mounts at 90° on J2)
 * [3D render, top](exports/Sthymuli-cardinalboard_3d_top.png) / [bottom](exports/Sthymuli-cardinalboard_3d_bottom.png)
+* JLCPCB fabrication files for the whole panel (main board + sensor stub):
+  * [Gerbers + drill (zip)](exports/Sthymuli-cardinalboard_gerbers.zip)
+  * [BOM (CSV)](exports/Sthymuli-cardinalboard_bom.csv)
+  * [Placement / CPL (CSV)](exports/Sthymuli-cardinalboard_cpl.csv)
 
 To run the same export locally: `scripts/export.sh` (see the comment at the top of the script for the Flatpak KiCad variant).

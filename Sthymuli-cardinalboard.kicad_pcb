@@ -1061,7 +1061,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C3178303"
+		(property "LCSC" "C3178303"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -6226,7 +6226,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C42371093"
+		(property "LCSC" "C42371093"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -13082,7 +13082,7 @@
 		(path "/c70cc3e8-a331-4ded-929b-ebcfc5935758")
 		(sheetname "/")
 		(sheetfile "Sthymuli-cardinalboard.kicad_sch")
-		(attr smd dnp)
+		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 5.43 1.81)
@@ -13805,7 +13805,7 @@
 		(path "/394e6801-67c1-498f-8c9b-1d5cfb925c2d")
 		(sheetname "/")
 		(sheetfile "Sthymuli-cardinalboard.kicad_sch")
-		(attr smd)
+		(attr smd dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -5.43 -1.81)
@@ -14312,7 +14312,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr smd)
+		(attr smd dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.14058 -0.51)
@@ -14491,7 +14491,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr smd)
+		(attr smd dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.237258 0.5225)
@@ -14630,7 +14630,7 @@
 				(justify mirror)
 			)
 		)
-		(property "LCSC Part" "C5290175"
+		(property "LCSC" "C5290175"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -15117,7 +15117,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr smd)
+		(attr smd dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.14058 -0.51)
@@ -15288,7 +15288,7 @@
 				(pins "7" "1" "2" "8" "6" "5" "4" "3")
 			)
 		)
-		(attr smd)
+		(attr smd dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -1.97 1.29)
@@ -15624,7 +15624,7 @@
 				(justify mirror)
 			)
 		)
-		(property "LCSC Part" "C262721"
+		(property "LCSC" "C262721"
 			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
@@ -16349,7 +16349,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr smd)
+		(attr smd dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.14058 -0.51)
@@ -16709,7 +16709,7 @@
 				(pins "1" "2")
 			)
 		)
-		(attr smd)
+		(attr smd dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -0.14058 -0.51)

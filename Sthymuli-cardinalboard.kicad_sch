@@ -594,7 +594,7 @@
 					)
 				)
 			)
-			(property "LCSC Part" "C262721"
+			(property "LCSC" "C262721"
 				(at 0 -43.18 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1271,7 +1271,7 @@
 					)
 				)
 			)
-			(property "LCSC Part" "C5290175"
+			(property "LCSC" "C5290175"
 				(at 0 -17.78 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2419,7 +2419,7 @@
 					)
 				)
 			)
-			(property "LCSC Part" "C42371093"
+			(property "LCSC" "C42371093"
 				(at 0 -24.13 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2710,7 +2710,7 @@
 					)
 				)
 			)
-			(property "LCSC Part" "C3178303"
+			(property "LCSC" "C3178303"
 				(at 0 -27.94 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -8381,7 +8381,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C262721"
+		(property "LCSC" "C262721"
 			(at 52.07 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -9694,7 +9694,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "394e6801-67c1-498f-8c9b-1d5cfb925c2d")
 		(property "Reference" "J1"
 			(at 194.31 88.392 0)
@@ -11001,7 +11001,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "4c0efa1e-e742-44f8-b070-133b140c39c5")
 		(property "Reference" "R5"
 			(at 243.586 83.82 0)
@@ -11340,7 +11340,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C3178303"
+		(property "LCSC" "C3178303"
 			(at 241.3 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -12224,7 +12224,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "6b120ef4-76d5-458b-ba16-2f89acf5aa49")
 		(property "Reference" "C1"
@@ -13374,7 +13374,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "8d2a8523-6ee7-424f-a6db-742776ea7fce")
 		(property "Reference" "C4"
@@ -13709,7 +13709,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "8f928498-94b5-440f-b489-97e9a6e2850e")
 		(property "Reference" "U1"
 			(at 248.412 91.694 0)
@@ -16222,7 +16222,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C5290175"
+		(property "LCSC" "C5290175"
 			(at 25.4 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -16464,7 +16464,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "ccda1ad4-1f15-417b-924a-4c7afab1a9be")
 		(property "Reference" "C5"
@@ -17731,7 +17731,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C42371093"
+		(property "LCSC" "C42371093"
 			(at 142.24 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -17937,7 +17937,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "fc7e1156-ec2e-45ea-9fae-b351d81e6b39")
 		(property "Reference" "C18"
 			(at 237.49 87.63 0)
@@ -18661,7 +18661,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp yes)
+		(dnp no)
 		(uuid "c70cc3e8-a331-4ded-929b-ebcfc5935758")
 		(property "Reference" "J3"
 			(at 194.31 108.712 0)
