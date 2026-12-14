@@ -76,7 +76,40 @@
           "width": 0.0
         }
       ],
-      "drc_exclusions": [],
+      "drc_exclusions": [
+        [
+          "silk_edge_clearance|84909558|83531077|4ed94dac-bd15-4b0e-b8ec-b7e5cb213ad1|4733ffba-4f21-41aa-8099-d8396dd5b778",
+          "D1 sits on the curved left edge; the fab clips its outline there"
+        ],
+        [
+          "silk_edge_clearance|84909558|83531077|4ed94dac-bd15-4b0e-b8ec-b7e5cb213ad1|6eeca169-e872-425e-841a-6fb581fa3671",
+          "D1 sits on the curved left edge; the fab clips its outline there"
+        ],
+        [
+          "silk_edge_clearance|157919683|108168659|eb1c5a7e-f4e7-4724-ad5c-3a00db077b5d|4efe9f71-671a-4c90-a4ff-dd89ec2d9d43",
+          "Right-angle header J1 is as long as the sensor stub; its body outline runs 0.1 mm past the stub edge"
+        ],
+        [
+          "silk_edge_clearance|121987159|97718659|cc943247-4a94-4256-b0ec-d31a0d2233d1|abf4ec77-f29b-4b69-9c95-6b6e4f51b515",
+          "BT2 (18650 holder) outline overhangs the board edge by design"
+        ],
+        [
+          "silk_overlap|150602023|97746159|82a4debc-a18f-4b9e-b9d1-f154e094bc92|abf4ec77-f29b-4b69-9c95-6b6e4f51b515",
+          "BT2 outline crosses the break-off sensor stub; snap the stub off before fitting the holder"
+        ],
+        [
+          "silk_overlap|157919683|97718659|4efe9f71-671a-4c90-a4ff-dd89ec2d9d43|abf4ec77-f29b-4b69-9c95-6b6e4f51b515",
+          "BT2 outline crosses the break-off sensor stub; snap the stub off before fitting the holder"
+        ],
+        [
+          "silk_over_copper|149739765|97718659|abf4ec77-f29b-4b69-9c95-6b6e4f51b515|fe4d6ecc-e9fe-4d60-b4b8-65267c9e6e75",
+          "BT2 outline crosses the break-off sensor stub; snap the stub off before fitting the holder"
+        ],
+        [
+          "silk_over_copper|151389765|97718659|abf4ec77-f29b-4b69-9c95-6b6e4f51b515|d657e8ac-e57b-4c9d-b07a-134db3e4f98b",
+          "BT2 outline crosses the break-off sensor stub; snap the stub off before fitting the holder"
+        ]
+      ],
       "meta": {
         "version": 2
       },
