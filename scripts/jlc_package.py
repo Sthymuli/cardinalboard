@@ -31,6 +31,19 @@ def zip_gerbers(src, dst):
     print(f"{dst}: {len(files)} files")
 
 
+def jlc_rotation(rot, side):
+    """KiCad rotation -> JLC rotation, in (-180, 180].
+
+    KiCad mirrors bottom-side footprints, JLC does not: a bottom part's angle
+    becomes 180 - angle (as in kicad-jlcpcb-tools and KiBot's mirror_bottom).
+    Top-side angles are kept.
+    """
+    if side == "bottom":
+        rot = 180.0 - rot
+    rot = rot % 360.0
+    return rot - 360.0 if rot > 180.0 else rot
+
+
 def cpl(src, dst, refs):
     # kicad-cli: Ref,Val,Package,PosX,PosY,Rot,Side (mm, Y up, X not negated on the bottom)
     # Only parts that are in the BOM: solder jumpers and other footprints
@@ -41,9 +54,10 @@ def cpl(src, dst, refs):
         w = csv.writer(f)
         w.writerow(["Designator", "Val", "Package", "Mid X", "Mid Y", "Rotation", "Layer"])
         for r in rows:
+            side = r["Side"].strip().lower()
             w.writerow([r["Ref"], r["Val"], r["Package"],
                         f'{float(r["PosX"]):.4f}mm', f'{float(r["PosY"]):.4f}mm',
-                        f'{float(r["Rot"]):.1f}', r["Side"].strip().lower()])
+                        f'{jlc_rotation(float(r["Rot"]), side):.1f}', side])
     print(f"{dst}: {len(rows)} placements")
     missing = refs - {r["Ref"] for r in rows}
     if missing:

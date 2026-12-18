@@ -60,6 +60,6 @@ Regenerated automatically by the [export workflow](.github/workflows/export.yml)
 * JLCPCB fabrication files for the whole panel (main board + sensor stub):
   * [Gerbers + drill (zip)](exports/Sthymuli-cardinalboard_gerbers.zip)
   * [BOM (CSV)](exports/Sthymuli-cardinalboard_bom.csv)
-  * [Placement / CPL (CSV)](exports/Sthymuli-cardinalboard_cpl.csv)
+  * [Placement / CPL (CSV)](exports/Sthymuli-cardinalboard_cpl.csv); bottom-side rotations are converted to JLC's convention (180 - KiCad angle), because KiCad mirrors bottom parts and JLC does not
 
 To run the same export locally: `scripts/export.sh` (see the comment at the top of the script for the Flatpak KiCad variant).
